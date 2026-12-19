@@ -1,6 +1,6 @@
 ---
 name: sigmaos-craft-effect-maintenance
-description: Maintain SigmaOS-craft-effect (system): Craft visual effects and compositing engine for SigmaOS
+description: "Maintain SigmaOS-craft-effect (system): Craft visual effects and compositing engine for SigmaOS"
 ---
 
 # SigmaOS-craft-effect Maintenance & Parity Skill
